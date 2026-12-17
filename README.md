@@ -72,6 +72,25 @@ npm run preview
 
 ---
 
+## Cloudflare Pages での公開手順
+
+### 方法A：GitHub 連携（自動ビルド・自動デプロイ推奨）
+1. [Cloudflare ダッシュボード](https://dash.cloudflare.com/) にログインし、**Workers & Pages → Pages → Connect to Git** を選択します。
+2. GitHub リポジトリ `sooou0131/periodic-table-3d-lab` を選択します。
+3. ビルド設定を以下のように指定します（`.node-version` に `22` を記載済みのため Node.js 22 が自動選択されます）：
+   - **Framework preset**: `Vite`
+   - **Build command**: `npm run build`
+   - **Build output directory**: `dist`
+4. **Save and Deploy** をクリックすると即座に公開され、以降の `main` プッシュごとに自動更新されます。
+
+### 方法B：Wrangler CLI（ダイレクトアップロード）
+```bash
+npm run build
+npm run deploy:cf
+```
+
+---
+
 ## ライセンス
 
 MIT License ([LICENSE](./LICENSE))
