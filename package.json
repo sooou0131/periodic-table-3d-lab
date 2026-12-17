@@ -1,0 +1,19 @@
+{
+  "name": "periodic-table-3d-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "全118元素の3Dシミュレーション、化合物（組成式・構造式・立体形状・結合）、化学基礎・無機化学完全解説、フラッシュカードを備えた学習教材Webアプリ",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "validate": "node scripts/validate-data.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}

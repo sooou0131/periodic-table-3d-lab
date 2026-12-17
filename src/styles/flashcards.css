@@ -1,0 +1,259 @@
+/* Flashcards, Periodic Table Fill-in Drill, Quiz & Mnemonics Styles */
+
+.fc-mode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.fc-workspace {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1.1rem;
+  align-items: start;
+}
+
+.fc-deck-sidebar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.fc-deck-btn {
+  text-align: left;
+  padding: 0.58rem 0.72rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  transition: all 0.15s ease;
+}
+
+.fc-deck-btn:hover {
+  border-color: var(--border-strong);
+}
+
+.fc-deck-btn.is-active {
+  background-color: var(--accent-primary-soft);
+  border-color: var(--accent-primary);
+}
+
+.fc-deck-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.fc-deck-desc {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.fc-stage {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.fc-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+/* 3D Flip Card */
+.fc-card-perspective {
+  perspective: 1200px;
+  width: 100%;
+  min-height: 295px;
+  cursor: pointer;
+}
+
+.fc-card-inner {
+  position: relative;
+  width: 100%;
+  min-height: 295px;
+  transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-style: preserve-3d;
+}
+
+.fc-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.fc-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-elevated);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 0.65rem;
+}
+
+.fc-card-back {
+  transform: rotateY(180deg);
+  background-color: var(--bg-surface);
+}
+
+.fc-front-kicker {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.fc-main-prompt {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 3vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.fc-sub-hint {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  max-width: 560px;
+}
+
+.fc-actions-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+/* Fill-in Periodic Table Drill */
+.drill-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.drill-grid {
+  display: grid;
+  grid-template-columns: repeat(18, minmax(50px, 1fr));
+  gap: 4px;
+  min-width: 960px;
+}
+
+.drill-cell {
+  border: 1px solid var(--border-subtle);
+  border-radius: 5px;
+  padding: 0.25rem;
+  background-color: var(--bg-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-height: 54px;
+}
+
+.drill-cell.is-correct {
+  background-color: var(--accent-teal-soft);
+  border-color: var(--accent-teal);
+}
+
+.drill-cell.is-wrong {
+  background-color: var(--accent-danger-soft);
+  border-color: var(--accent-danger);
+}
+
+.drill-cell-z {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--text-muted);
+}
+
+.drill-input {
+  width: 100%;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  padding: 0.16rem 0.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+/* Quiz Mode */
+.quiz-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.quiz-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.quiz-opt-btn {
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.quiz-opt-btn:hover:not(:disabled) {
+  border-color: var(--accent-primary);
+}
+
+.quiz-opt-btn.is-correct {
+  background-color: var(--accent-teal-soft);
+  border-color: var(--accent-teal);
+}
+
+.quiz-opt-btn.is-wrong {
+  background-color: var(--accent-danger-soft);
+  border-color: var(--accent-danger);
+}
+
+@media (max-width: 900px) {
+  .fc-workspace {
+    grid-template-columns: 1fr;
+  }
+  .quiz-options {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,83 @@
+:root {
+  /* Typography */
+  --font-sans: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+  --font-display: 'Space Grotesk', 'Noto Sans JP', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Editorial Science Lab - Warm Light Theme (Default) */
+  --bg-page: #f7f6f2;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efece6;
+  --bg-elevated: #fcfbf9;
+
+  --text-primary: #181c20;
+  --text-secondary: #4a5562;
+  --text-muted: #6e7885;
+
+  --border-subtle: #e2ddd3;
+  --border-strong: #c8c1b4;
+
+  --accent-primary: #1d4ed8;
+  --accent-primary-soft: rgba(29, 78, 216, 0.1);
+  --accent-teal: #0f766e;
+  --accent-teal-soft: rgba(15, 118, 110, 0.1);
+  --accent-amber: #b45309;
+  --accent-amber-soft: rgba(180, 83, 9, 0.1);
+  --accent-danger: #b91c1c;
+  --accent-danger-soft: rgba(185, 28, 28, 0.1);
+
+  --shadow-sm: 0 1px 2px rgba(24, 28, 32, 0.05);
+  --shadow-md: 0 4px 12px rgba(24, 28, 32, 0.07);
+  --shadow-lg: 0 10px 26px rgba(24, 28, 32, 0.1);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* State Colors */
+  --state-solid-bg: #e2e8f0;
+  --state-solid-fg: #1e293b;
+  --state-liquid-bg: #dbeafe;
+  --state-liquid-fg: #1d4ed8;
+  --state-gas-bg: #fef3c7;
+  --state-gas-fg: #b45309;
+  --state-unknown-bg: #f1f5f9;
+  --state-unknown-fg: #64748b;
+}
+
+[data-theme='dark'] {
+  /* Deep Slate + Teal + Amber (NO purple accents on dark!) */
+  --bg-page: #0f172a;
+  --bg-surface: #162032;
+  --bg-subtle: #1e293b;
+  --bg-elevated: #233148;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --border-subtle: #293548;
+  --border-strong: #3b4b63;
+
+  --accent-primary: #14b8a6;
+  --accent-primary-soft: rgba(20, 184, 166, 0.15);
+  --accent-teal: #2dd4bf;
+  --accent-teal-soft: rgba(45, 212, 191, 0.15);
+  --accent-amber: #f59e0b;
+  --accent-amber-soft: rgba(245, 158, 11, 0.15);
+  --accent-danger: #f87171;
+  --accent-danger-soft: rgba(248, 113, 113, 0.15);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.55);
+
+  --state-solid-bg: #243247;
+  --state-solid-fg: #e2e8f0;
+  --state-liquid-bg: rgba(56, 189, 248, 0.22);
+  --state-liquid-fg: #7dd3fc;
+  --state-gas-bg: rgba(245, 158, 11, 0.22);
+  --state-gas-fg: #fcd34d;
+  --state-unknown-bg: #1e293b;
+  --state-unknown-fg: #94a3b8;
+}

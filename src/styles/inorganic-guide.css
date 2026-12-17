@@ -1,0 +1,172 @@
+/* Inorganic Chemistry & Foundational Chemistry Master Guide Styles */
+
+.guide-tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.1rem;
+}
+
+.guide-tab-btn {
+  padding: 0.52rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.guide-tab-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.guide-tab-btn.is-active {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+[data-theme='dark'] .guide-tab-btn.is-active {
+  color: #082f2c;
+}
+
+.guide-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.guide-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.guide-panel h2 {
+  margin: 0 0 0.75rem 0;
+  font-family: var(--font-display);
+  font-size: 1.14rem;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.45rem;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 0.85rem;
+}
+
+.compare-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem;
+  background-color: var(--bg-elevated);
+}
+
+.compare-card h3 {
+  margin: 0 0 0.45rem 0;
+  font-size: 0.96rem;
+  color: var(--accent-primary);
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.chem-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  min-width: 640px;
+}
+
+.chem-table th,
+.chem-table td {
+  padding: 0.58rem 0.68rem;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  vertical-align: top;
+}
+
+.chem-table th {
+  background-color: var(--bg-subtle);
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.chem-table tr:hover td {
+  background-color: var(--bg-elevated);
+}
+
+.flame-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.7rem;
+}
+
+.flame-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-elevated);
+  cursor: pointer;
+}
+
+.flame-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.ionization-strip {
+  display: flex;
+  gap: 0.3rem;
+  overflow-x: auto;
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+
+.ion-step-pill {
+  padding: 0.38rem 0.62rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-elevated);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.86rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ion-step-pill.is-h {
+  border-color: var(--accent-amber);
+  background-color: var(--accent-amber-soft);
+}
+
+.sep-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 0.75rem;
+}
+
+.sep-step-card {
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-teal);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem 0.9rem;
+  background-color: var(--bg-elevated);
+}
+
+.sep-step-card h3 {
+  margin: 0 0 0.3rem 0;
+  font-size: 0.92rem;
+}
