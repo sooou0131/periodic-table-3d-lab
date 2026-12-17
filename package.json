@@ -9,7 +9,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "validate": "node scripts/validate-data.mjs",
-    "deploy:cf": "npx wrangler pages deploy dist --project-name=periodic-table-3d-lab"
+    "deploy:cf": "npx wrangler deploy"
   },
   "dependencies": {
     "three": "^0.187.0"

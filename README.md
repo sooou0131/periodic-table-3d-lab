@@ -72,22 +72,27 @@ npm run preview
 
 ---
 
-## Cloudflare Pages での公開手順
+## Cloudflare Workers (Static Assets) / Pages での公開手順
 
-### 方法A：GitHub 連携（自動ビルド・自動デプロイ推奨）
-1. [Cloudflare ダッシュボード](https://dash.cloudflare.com/) にログインし、**Workers & Pages → Pages → Connect to Git** を選択します。
-2. GitHub リポジトリ `sooou0131/periodic-table-3d-lab` を選択します。
-3. ビルド設定を以下のように指定します（`.node-version` に `22` を記載済みのため Node.js 22 が自動選択されます）：
-   - **Framework preset**: `Vite`
-   - **Build command**: `npm run build`
-   - **Build output directory**: `dist`
-4. **Save and Deploy** をクリックすると即座に公開され、以降の `main` プッシュごとに自動更新されます。
+### 方法A：Cloudflare Workers + Git 連携（Workers Builds 推奨）
+本リポジトリには Workers Static Assets 用の [`wrangler.jsonc`](./wrangler.jsonc)（`assets.directory: "./dist"`・`workers_dev: true`・`not_found_handling: "single-page-application"`）および `.node-version`（`22`）が含まれています。
 
-### 方法B：Wrangler CLI（ダイレクトアップロード）
+1. [Cloudflare ダッシュボード](https://dash.cloudflare.com/) の **Workers & Pages → Create → Workers → Git リポジトリを接続** から `sooou0131/periodic-table-3d-lab` を選択します。
+2. **設定 → ビルド** で以下を設定します：
+   - **ビルドコマンド**: `npm run build`
+   - **デプロイコマンド**: `npx wrangler deploy`
+3. デプロイ完了後、Worker の **設定 → ドメインとルート** で `workers.dev` が **有効** になっていることを確認します（無効のままの場合は「有効にする」をクリックすると `*.workers.dev` URL が発行されます）。
+
+### 方法B：Cloudflare Pages（GitHub 連携）
+1. **Workers & Pages → Pages → Connect to Git** から `sooou0131/periodic-table-3d-lab` を選択します。
+2. **Framework preset**: `Vite` / **Build command**: `npm run build` / **Build output directory**: `dist` を指定して **Save and Deploy** します。
+
+### 方法C：Wrangler CLI（ローカルから直接デプロイ）
 ```bash
 npm run build
 npm run deploy:cf
 ```
+（または Pages に手動アップロードする場合: `npx wrangler pages deploy dist --project-name=periodic-table-3d-lab`）
 
 ---
 
